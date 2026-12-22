@@ -2,7 +2,7 @@
 
 An experiment from 25 November 2026. It reads a public GitHub repository, has Gemini describe its architecture, and then has Gemini generate a rewritten version of the project on a chosen stack.
 
-It was a single AI Studio session, pushed once and never continued. It is not maintained. It is kept as a reference, not developed further, and not archived, so the history and files stay readable.
+It was a single AI Studio session, pushed once and never continued. It is not maintained. It is kept as a reference, not developed further, and is now archived, so the history and files stay readable.
 
 ## What it did
 
